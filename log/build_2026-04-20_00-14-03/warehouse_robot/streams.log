@@ -1,0 +1,72 @@
+[0.042s] Invoking command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake /home/pes2ug23cs146/warehouse_ws/src/warehouse_robot -DCMAKE_INSTALL_PREFIX=/home/pes2ug23cs146/warehouse_ws/install/warehouse_robot
+[0.604s] -- The C compiler identification is GNU 11.4.0
+[0.925s] -- The CXX compiler identification is GNU 11.4.0
+[0.972s] -- Detecting C compiler ABI info
+[1.174s] -- Detecting C compiler ABI info - done
+[1.186s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.221s] -- Detecting C compile features
+[1.227s] -- Detecting C compile features - done
+[1.242s] -- Detecting CXX compiler ABI info
+[1.448s] -- Detecting CXX compiler ABI info - done
+[1.486s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.486s] -- Detecting CXX compile features
+[1.487s] -- Detecting CXX compile features - done
+[1.584s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.977s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.320s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[2.520s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.545s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.578s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.628s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.684s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.872s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.892s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.266s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.347s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.433s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.498s] -- Looking for pthread.h
+[3.784s] -- Looking for pthread.h - found
+[3.784s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.045s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.048s] -- Found Threads: TRUE  
+[4.377s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[4.391s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[4.501s] -- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)
+[4.709s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.918s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.923s] -- Added test 'lint_cmake' to check CMake code style
+[4.927s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.935s] -- Added test 'xmllint' to check XML markup files
+[4.944s] -- Configuring done
+[4.956s] -- Generating done
+[4.963s] -- Build files have been written to: /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot
+[4.986s] Invoked command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake /home/pes2ug23cs146/warehouse_ws/src/warehouse_robot -DCMAKE_INSTALL_PREFIX=/home/pes2ug23cs146/warehouse_ws/install/warehouse_robot
+[4.988s] Invoking command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --build /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot -- -j8 -l8
+[5.083s] Invoked command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --build /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot -- -j8 -l8
+[5.101s] Invoking command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --install /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot
+[5.118s] -- Install configuration: ""
+[5.119s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/urdf
+[5.119s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/urdf/warehouse_robot.urdf.xacro
+[5.120s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/worlds
+[5.121s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/launch
+[5.121s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/launch/display.launch.py
+[5.121s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/launch/gazebo.launch.py
+[5.121s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/config
+[5.121s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/maps
+[5.121s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/src
+[5.122s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/ament_index/resource_index/package_run_dependencies/warehouse_robot
+[5.125s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/ament_index/resource_index/parent_prefix_path/warehouse_robot
+[5.125s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.sh
+[5.125s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.dsv
+[5.127s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/environment/path.sh
+[5.127s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/environment/path.dsv
+[5.127s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/local_setup.bash
+[5.128s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/local_setup.sh
+[5.128s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/local_setup.zsh
+[5.128s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/local_setup.dsv
+[5.128s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/package.dsv
+[5.129s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/ament_index/resource_index/packages/warehouse_robot
+[5.130s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig.cmake
+[5.131s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig-version.cmake
+[5.131s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/package.xml
+[5.136s] Invoked command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --install /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot

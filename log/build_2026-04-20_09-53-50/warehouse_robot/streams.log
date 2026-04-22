@@ -1,0 +1,9 @@
+[0.016s] Invoking command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot': /usr/bin/cmake --build /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot -- -j8 -l8
+[0.050s] -- Configuring incomplete, errors occurred!
+[0.050s] See also "/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot/CMakeFiles/CMakeOutput.log".
+[0.051s] [31mCMake Error at CMakeLists.txt:31:
+[0.051s]   Parse error.  Function missing ending ")".  End of file reached.
+[0.051s] 
+[0.051s] [0m
+[0.052s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.054s] Invoked command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot' returned '2': /usr/bin/cmake --build /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot -- -j8 -l8

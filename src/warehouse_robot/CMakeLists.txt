@@ -25,4 +25,13 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 
+install(DIRECTORY urdf worlds launch config maps src
+	DESTINATION share/${PROJECT_NAME})
+
+install(PROGRAMS
+	src/goal_sender.py
+	DESTINATION lib/${PROJECT_NAME}
+)
+
 ament_package()
+

@@ -1,0 +1,187 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="warehouse">
+
+    <!-- REQUIRED ROS plugins -->
+    <plugin name="gazebo_ros_init" filename="libgazebo_ros_init.so"/>
+    <plugin name="gazebo_ros_factory" filename="libgazebo_ros_factory.so"/>
+
+    <!-- Lighting -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <!-- Physics -->
+    <physics name="1ms" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <!-- South wall -->
+    <model name="wall_south">
+      <static>true</static>
+      <pose>5 0 0.5 0 0 0</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>20 0.1 1</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>20 0.1 1</size></box></geometry>
+          <material><ambient>0.6 0.6 0.6 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- North wall -->
+    <model name="wall_north">
+      <static>true</static>
+      <pose>5 10 0.5 0 0 0</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>20 0.1 1</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>20 0.1 1</size></box></geometry>
+          <material><ambient>0.6 0.6 0.6 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- West wall -->
+    <model name="wall_west">
+      <static>true</static>
+      <pose>-5 5 0.5 0 0 1.5708</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>10 0.1 1</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>10 0.1 1</size></box></geometry>
+          <material><ambient>0.6 0.6 0.6 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- East wall -->
+    <model name="wall_east">
+      <static>true</static>
+      <pose>15 5 0.5 0 0 1.5708</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>10 0.1 1</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>10 0.1 1</size></box></geometry>
+          <material><ambient>0.6 0.6 0.6 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Shelf Row A -->
+    <model name="shelf_A1">
+      <static>true</static>
+      <pose>2 3 0.5 0 0 0</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>3 0.2 1</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>3 0.2 1</size></box></geometry>
+          <material><ambient>0.5 0.3 0.1 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="shelf_A2">
+      <static>true</static>
+      <pose>7 3 0.5 0 0 0</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>3 0.2 1</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>3 0.2 1</size></box></geometry>
+          <material><ambient>0.5 0.3 0.1 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Shelf Row B -->
+    <model name="shelf_B1">
+      <static>true</static>
+      <pose>2 7 0.5 0 0 0</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>3 0.2 1</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>3 0.2 1</size></box></geometry>
+          <material><ambient>0.5 0.3 0.1 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="shelf_B2">
+      <static>true</static>
+      <pose>7 7 0.5 0 0 0</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>3 0.2 1</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>3 0.2 1</size></box></geometry>
+          <material><ambient>0.5 0.3 0.1 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Zone markers -->
+    <model name="zone_A1_marker">
+      <static>true</static>
+      <pose>2 1.5 0.01 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry><box><size>0.5 0.5 0.02</size></box></geometry>
+          <material><ambient>1 0 0 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="zone_A2_marker">
+      <static>true</static>
+      <pose>7 1.5 0.01 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry><box><size>0.5 0.5 0.02</size></box></geometry>
+          <material><ambient>0 1 0 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="zone_B1_marker">
+      <static>true</static>
+      <pose>2 8.5 0.01 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry><box><size>0.5 0.5 0.02</size></box></geometry>
+          <material><ambient>0 0 1 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="zone_B2_marker">
+      <static>true</static>
+      <pose>7 8.5 0.01 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry><box><size>0.5 0.5 0.02</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>

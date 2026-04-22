@@ -1,0 +1,31 @@
+[0.140s] Invoking command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --build /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot -- -j8 -l8
+[0.265s] Invoked command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --build /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot -- -j8 -l8
+[0.294s] Invoking command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --install /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot
+[0.319s] -- Install configuration: ""
+[0.320s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/urdf
+[0.320s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/urdf/warehouse_robot.urdf.xacro
+[0.326s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/worlds
+[0.327s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/worlds/warehouse.world
+[0.327s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/launch
+[0.329s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/launch/display.launch.py
+[0.330s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/launch/gazebo.launch.py
+[0.331s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/config
+[0.332s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/config/zones.yaml
+[0.332s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/maps
+[0.332s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/src
+[0.333s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/ament_index/resource_index/package_run_dependencies/warehouse_robot
+[0.333s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/ament_index/resource_index/parent_prefix_path/warehouse_robot
+[0.333s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.sh
+[0.333s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.dsv
+[0.333s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/environment/path.sh
+[0.333s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/environment/path.dsv
+[0.333s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/local_setup.bash
+[0.334s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/local_setup.sh
+[0.334s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/local_setup.zsh
+[0.334s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/local_setup.dsv
+[0.336s] -- Installing: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/package.dsv
+[0.336s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/ament_index/resource_index/packages/warehouse_robot
+[0.337s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig.cmake
+[0.337s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig-version.cmake
+[0.337s] -- Up-to-date: /home/pes2ug23cs146/warehouse_ws/install/warehouse_robot/share/warehouse_robot/package.xml
+[0.342s] Invoked command in '/home/pes2ug23cs146/warehouse_ws/build/warehouse_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_teleop:/home/pes2ug23cs146/turtlebot3_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --install /home/pes2ug23cs146/warehouse_ws/build/warehouse_robot
